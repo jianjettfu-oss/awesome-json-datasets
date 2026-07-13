@@ -7,6 +7,7 @@ A curated list of awesome JSON datasets that don't require authentication.
 
 ## Contents
 * [Bitcoin](#bitcoin)
+* [Banking](#banking)
 * [Climate](#climate)
 * [Crime](#crime)
 * [Currency](#currency)
@@ -34,6 +35,9 @@ A curated list of awesome JSON datasets that don't require authentication.
 * [Unconfirmed Transactions](https://blockchain.info/unconfirmed-transactions?format=json)
 
 > Pro Tip: Check out [Cryptocurrency Market Capitalizations](https://api.coinmarketcap.com/v1/ticker/) for more cryptocurrency prices.
+
+## Banking
+* [Banking Access Index](https://www.globalsolo.global/data/banking-access-index.json) *(Which of 18 US banking providers accept non-US-resident business owners, across 8 countries — CC-BY, evidence-verified)*
 
 ## Climate
 
